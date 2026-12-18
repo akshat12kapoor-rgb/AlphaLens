@@ -97,3 +97,8 @@ engine, valuation, and sentiment scoring.
 
 AlphaLens is for research, learning and simulation. It places no real trades and is
 not financial advice.
+
+## License
+
+The code is released under the [MIT License](LICENSE). The market data and news snapshots
+in `fixtures/` come from Yahoo Finance and are not covered by it.
